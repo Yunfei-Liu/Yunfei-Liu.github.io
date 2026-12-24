@@ -1,22 +1,35 @@
 # 🔥 News
+- *[December, 2026]*: &nbsp;📢 Call for paper! Our CVPR 2027 Workshop proposal (Physics-Inspired Visual AI - Grounding Foundation, Generative, and World Models in Physical Principles - In Conjunction with IJCV Special Issue) is accepted. Project page and Details are coming soon!
+- *[December, 2026]*: &nbsp;🎉 We release two robot-human interaction papers, [EIH](https://arxiv.org/abs/2612.34237) and [EIP](https://arxiv.org/abs/2611.27327).
+- *[December, 2026]*: &nbsp;🎉 I serve as a Area Chair for [ACMMM 2027](https://2027.acmmm.org/).
+- *[November, 2026]*: &nbsp;🎉 I serve as a Area Chair for [ICPR 2027](https://www.icpr2027.com/).
+- *[November, 2026]*: &nbsp;🎉 A dexterous manipulation and tactile sensing project supported by the Natural Science Foundation of. Gansu Province, China!
+- *[November, 2026]*: &nbsp;📢 Call for paper! We host IJCV special issue named **Physics-Inspired Visual AI**! [Details](https://ijcv-pivai.github.io/)
+- *[November, 2026]*: &nbsp;🎉 One AAAI paper is accepted. Project and Code are coming soon!
 - *[March, 2026]*: &nbsp;🎉 One SIGGRAPH paper is accepted. [Project](https://wujh2001.github.io/PEAR/) and [codes](https://github.com/Pixel-Talk/PEAR/) are released, welcome to star us!
 - *[March, 2026]*: &nbsp;🎉 I serve as a Area Chair for [ICPR 2026](https://icpr2026.org/).
 - *[July, 2025]*: &nbsp;🎉 One TVCG paper is accepted. Project and demos are coming soon.
 - *[July, 2025]*: &nbsp;🎉 I will serve as a Program Committee for [AAAI 2026](https://aaai.org/conference/aaai/aaai-26/).
-- *[June, 2025]*: &nbsp;🎉 Two ICCV papers are accepted. Codes and demos are coming soon.
-- *[May, 2025]*: &nbsp;🎉 We introcuce [**GUAVA**](https://eastbeanzhang.github.io/GUAVA/), a new Upper Body 3D Gaussian Avatar.
-- *[May, 2025]*: &nbsp;🎉 The [code](https://github.com/Pixel-Talk/HRAvatar) of `HRAvatar` has been released.
-- *[March, 2025]*: &nbsp;🎉 The [code](https://github.com/julia-cherry/Teaser_official) of `TEASER` has been released.
-- *[February, 2025]*: &nbsp;🎉 Our `HRAvatar` has been accepted to CVPR 2025. 
-- *[Jan, 2025]*: &nbsp;🎉 Our `TEASER` has been accepted to ICLR 2025.
 
-- *[2024]*: 5 papers have been accepted by ICLR, CVPR, AAAI, ECCV.
+- *[2025]*: 5 papers have been accepted by TVCG, ICLR, CVPR, ICCV.
 
 <!-- fold below   -->
 <details>
 <summary>Click for More</summary>
 
 <ul>
+
+<li><em>[June, 2025]</em>: &nbsp;🎉 Two ICCV papers are accepted. Codes and demos are coming soon.</li>
+
+<li><em>[May, 2025]</em>: &nbsp;🎉 We introcuce <a href="https://eastbeanzhang.github.io/GUAVA/"><strong>GUAVA</strong></a>, a new Upper Body 3D Gaussian Avatar.</li>
+
+<li><em>[May, 2025]</em>: &nbsp;🎉 The <a href="https://github.com/Pixel-Talk/HRAvatar">code</a> of <code>HRAvatar</code> has been released.</li>
+
+<li><em>[March, 2025]</em>: &nbsp;🎉 The <a href="https://github.com/julia-cherry/Teaser_official">code</a> of <code>TEASER</code> has been released.</li>
+
+<li><em>[February, 2025]</em>: &nbsp;🎉 Our <code>HRAvatar</code> has been accepted to CVPR 2025.</li>
+
+<li><em>[Jan, 2025]</em>: &nbsp;🎉 Our <code>TEASER</code> has been accepted to ICLR 2025.</li>
 
 <li><em>[December, 2024]</em>: &nbsp;🎉 One <a href=https://aaai.org/Conferences/AAAI-25/>AAAI</a> paper has been accepted.</li>
 
