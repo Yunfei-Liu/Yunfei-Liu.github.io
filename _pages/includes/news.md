@@ -8,8 +8,6 @@
 - *[November, 2026]*: &nbsp;🎉 One AAAI paper is accepted. Project and Code are coming soon!
 - *[March, 2026]*: &nbsp;🎉 One SIGGRAPH paper is accepted. [Project](https://wujh2001.github.io/PEAR/) and [codes](https://github.com/Pixel-Talk/PEAR/) are released, welcome to star us!
 - *[March, 2026]*: &nbsp;🎉 I serve as a Area Chair for [ICPR 2026](https://icpr2026.org/).
-- *[July, 2025]*: &nbsp;🎉 One TVCG paper is accepted. Project and demos are coming soon.
-- *[July, 2025]*: &nbsp;🎉 I will serve as a Program Committee for [AAAI 2026](https://aaai.org/conference/aaai/aaai-26/).
 
 - *[2025]*: 5 papers have been accepted by TVCG, ICLR, CVPR, ICCV.
 
@@ -18,6 +16,10 @@
 <summary>Click for More</summary>
 
 <ul>
+
+<li><em>[July, 2025]</em>: &nbsp;🎉 One TVCG paper is accepted. Project and demos are coming soon.</li>
+
+<li><em>[July, 2025]</em>: &nbsp;🎉 I will serve as a Program Committee for <a href="https://aaai.org/conference/aaai/aaai-26/">AAAI 2026</a>.</li>
 
 <li><em>[June, 2025]</em>: &nbsp;🎉 Two ICCV papers are accepted. Codes and demos are coming soon.</li>
 
