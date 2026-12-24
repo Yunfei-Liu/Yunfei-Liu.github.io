@@ -4,6 +4,33 @@
 > 📩 denotes corresponding author, 📌 denotes co-first author.
 
 
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src='images/papers/eih.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[EIH: Embodied Interaction Harness: A Real-Time Runtime for Multimodal Human-Robot Interaction](https://arxiv.org/abs/2612.34237)
+
+**Yunfei Liu**, Youqiang Gui, Yu Li
+
+[**Project**](projects/eih26/index.html) | [**Paper**](https://arxiv.org/abs/2612.34237) 
+- 🤖 We propose **EIH**, a full-duplex real-time runtime that turns multimodal sensor streams into typed events for interruptible human-robot interaction.
+- ⚡️ Fast-slow arbitration handles barge-in and visual interrupts immediately, while speech-aligned motion stays synchronized on a physical humanoid.
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src='images/papers/eip.gif' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[EIP: Embodied Interaction Policy: A Unified Model for Full-Duplex Human-Robot Interaction](https://arxiv.org/abs/2611.27327)
+
+Youqiang Gui, **Yunfei Liu📩**, Lijian Lin, Ye Zhu, Jianan Wang, Cheng Peng📩, Yu Li
+
+[**Project**](https://youqiang-gui.github.io/EIP/) | [**Code**](https://github.com/Youqiang-Gui/EIP) 
+- 🤖 We propose **EIP**, a unified streaming framework that couples an interaction expert with a motion expert for full-duplex human-robot interaction.
+- ⚡️ Compared with a cascaded system, EIP achieves higher interaction success and reduces warm-start latency by **64%**.
+</div>
+</div>
+
+
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">SIGGRAPH 2026</div><img src='images/papers/sig26-pear.gif' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
@@ -18,15 +45,15 @@ Jiahao Wu, **Yunfei Liu📩**, Lijian Lin, Ye Zhu, Lei Zhu, Jingyi Li, Yu Li
 </div>
 
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src='images/projects/mango.gif' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ECCV 2026</div><img src='images/projects/mango.gif' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-[MANGO:Natural Multi-speaker 3D Talking Head Generation via 2D-Lifted Enhancement](https://arxiv.org/abs/2601.01749)
+[RealDyadic: Synthesizing Realistic Dyadic 3D Dialogue with Neural Appearance Priors](https://eccv.ecva.net/virtual/2026/poster/5048)
 
 Lei Zhu, Lijian Lin, Ye Zhu, Jiahao Wu, Xuehan Hou, Yu Li, **Yunfei Liu📩**, Jie Chen📩
 
 [**Project**](https://liuyunfei.net) | [**Video**](https://liuyunfei.net) 
-- 🧠 We propose MANGO, a two-stage framework using image-level supervision for realistic multi-speaker 3D motion and natural bidirectional listen-and-speak conversational behavior.
+- 🧠 We propose RealDyadic, a two-stage framework using image-level supervision for realistic multi-speaker 3D motion and natural bidirectional listen-and-speak conversational behavior.
 - 🎭 With the MANGO-Dialog dataset, our method achieves highly accurate and controllable 3D dialogue heads.
 </div>
 </div>
@@ -174,6 +201,8 @@ Mingfang Zhang, **Yunfei Liu**, Feng Lu
 - **Academic Impact:** This work is included by many backdoor attack/defense works, Such as [NAD ![](https://img.shields.io/github/stars/bboylyg/NAD?style=social)](https://github.com/bboylyg/NAD). This work is at the first place at [google scholar](https://scholar.google.com.hk/scholar?hl=zh-CN&as_sdt=0%2C5&q=backdoor+attack&btnG=) .
 </div>
 </div>
+
+- `arXiv 2026` [MIRA: Real-Time Full-Duplex Human-Robot Interaction for Embodied Companions](https://arxiv.org/abs/2609.24547), Lijian Lin, Ye Zhu, Fan Zhang, Yunfei Liu, Baofeng Li, Xianwen Zeng, Jianan Wang, Yu Li
 
 - `TVCG 2025` [Qffusion: Controllable Portrait Video Editing via Quadrant-Grid Attention Learning](https://www.computer.org/csdl/journal/tg/5555/01/11106190/28NPQuwUsaA), Maomao Li, Lijian Lin, **Yunfei Liu📩**, Ye Zhu, Yu Li
 

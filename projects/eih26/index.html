@@ -1,0 +1,234 @@
+<!doctype html>
+<html>
+<head>
+<title>EIH</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description"
+			content="Embodied Interaction Harness: A Real-Time Runtime for Multimodal Human-Robot Interaction">
+<link href="assets/bootstrap.min.css" rel="stylesheet" >
+<script src="assets/jquery-3.2.1.min.js"></script>
+<link href="https://fonts.googleapis.com/css?family=Open+Sans:300,400,700" rel="stylesheet">
+<link href="assets/style.css" rel="stylesheet">
+
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="assets/global_site_tag.js"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'UA-129271073-1');
+</script>
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="EIH">
+<meta name="twitter:description"
+			content="Embodied Interaction Harness: A Real-Time Runtime for Multimodal Human-Robot Interaction">
+<meta name="twitter:image"
+      content="figures/teaser.png">
+<style>
+.paperthumb {
+  float:left; width: 120px; margin: 3px 10px 7px 0;
+}
+.paperdesc {
+  clear: both;
+}
+:target {
+     background-color: yellow;
+}
+.results-wrap {
+  overflow-x: auto;
+  margin-bottom: 20px;
+}
+.results-wrap table {
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 92%;
+}
+.results-wrap th,
+.results-wrap td {
+  text-align: center;
+  vertical-align: middle;
+}
+.results-caption {
+  text-align: center;
+  margin-bottom: 50px;
+}
+</style>
+
+</head>
+<body class="nd-docs">
+<div class="nd-pageheader">
+ <div class="container">
+ <p class="lead">
+ <nobr><font color="#ff80be">E</font>mbodied <font color="#FF9933">I</font>nteraction <font color="#FFCC00">H</font>arness:</nobr><br>
+ A Real-Time Runtime for Multimodal Human–Robot Interaction
+<address>
+  <nobr><a href="http://liuyunfei.net"
+  >Yunfei Liu</a>,</nobr>
+  <nobr>Youqiang Gui,</nobr>
+  <nobr><a href="https://yu-li.github.io/"
+  >Yu Li</a></nobr>
+ <br>
+ <a href="https://www.idea.edu.cn">International Digital Economy Academy (IDEA), Shenzhen, China</a>
+</address>
+ </p>
+ </div>
+</div><!-- end nd-pageheader -->
+<div class="container">
+
+<div class="row">
+<div class="col text-center">
+<p>
+  <a href="https://arxiv.org/abs/2612.34237" class="d-inline-block p-3 align-top"><img height="100" width="78" src="figures/paper-snap.png" style="border:1px solid" data-nothumb><br>arXiv 2026<br>Paper</a>
+  <a href="https://arxiv.org/pdf/2612.34237v1" class="d-inline-block p-3 align-top"><img height="100" width="78" src="figures/paper-snap.png" style="border:1px solid" data-nothumb><br>PDF</a>
+</div>
+</div>
+
+<div class="row">
+<div class="col">
+
+<p style="text-align: center"><img src="./figures/teaser.png" style="max-width:85%"></p>
+<p style="text-align: center; margin-bottom: 50px;">
+    <b>TL;DR:</b> EIH is a training-free, full-duplex runtime that turns audio, vision, and instruction streams into interruptible robot speech and motion.
+</p>
+
+
+
+<h2>Abstract</h2>
+<p style="text-align: left; margin-left: 50px; margin-right: 50px; background-color: #f0f0f0; padding: 20px; border-radius: 10px;">
+Real-world social robotics is inherently multimodal, asynchronous, and interruptible. Robots must be capable of perceiving and interpreting human behaviors through visual and auditory channels, promptly providing appropriate verbal and physical feedback. On the human side, users can speak over the robot, reference new objects, or trigger safety protocols at any time, and these interactions may occur in multiple iterative loops. Existing embodied robots still focus on manipulation or co-speech motion generation, and interaction with humans remains underexplored. We propose <b>EIH (Embodied Interaction Harness)</b>, a full-duplex real-time runtime that transforms multimodal sensor streams into typed events, enacts rapid reflex policies with explicit safety and recovery mechanisms, synchronizes speech with motion, and records replayable interaction traces. EIH unifies a voice gateway, visual event sources, and actuators via a shared message bus. On a physical humanoid, session traces compare barge-in halt and recovery against a turn-based control that forbids mid-utterance cancel; matched scripts ablate visual-event commits and the slow deliberation path. We also propose a training-free motion realizer that produces semantically rich, speech-aligned co-speech motion and follows instructions; the system supports plug-and-play modules. Experiments show gains in interaction fluency and robustness, with co-speech motion on the same humanoid.
+</p>
+
+
+<h2>Overview</h2>
+
+<p>EIH orchestrates multimodal models with complementary capabilities—speech, language, vision, and action—within a unified framework, mapping them to robot actions and verbal responses. The runtime runs always-on: it continuously consumes human instruction, visual observation, and robot state, and yields a robot-action stream and a speech stream.</p>
+
+<p style="text-align: center"><img src="./figures/conception.png"
+  style="max-width:55%"></p>
+<p style="text-align: center; margin-bottom: 50px;">
+    The conceptual loop of multimodal interaction between a humanoid agent and human environments.
+</p>
+
+<p style="text-align: center"><img src="./figures/architecture.png"
+  style="max-width:85%"></p>
+<p style="text-align: center; margin-bottom: 50px;">
+    The overall architecture of EIH. Perception, interaction, and expressive control exchange events, replies, and robot state through a Shared Event Information Bus (SEIB).
+</p>
+
+<p> In summary, the main contributions of this paper are as follows:
+<ol>
+  <li>We propose a multi-modal full-duplex embodied interaction system, with an interruptible event runtime that commits multimodal cues on a shared stream, so modules can be swapped without rewriting the interaction loop.</li>
+  <li>We design a fast–slow arbitration that answers barge-in and visual interrupts immediately, while a slower path updates context and skills without blocking the tick.</li>
+  <li>We introduce a training-free speech–action coupling with a safety gate: existing motion realizers are scheduled, overwritten per body domain, and tracked under jerk limits, rather than replaced by a new generator.</li>
+</ol>
+
+
+<h2>Architecture</h2>
+
+<p>EIH consists of three modular layers. An <em>event-synchronized multimodal perception</em> layer fuses audio, instruction, vision, and the last robot state into a typed record, and commits the record only when a fused score crosses a threshold. A <em>fast–slow interaction layer</em> then maps the typed record to a verbal reply and a sentence-level non-verbal description: the fast path must finish in the interaction tick, while the slow path updates shared context and may inject skills from a library. An <em>expressive-control layer</em> estimates a speech-aligned duration, drives streaming text-to-motion and online retargeting, arbitrates co-speech motion against concurrent skills on disjoint body domains, and tracks the result with a jerk-limited online trajectory generator. Modules run as replaceable microservices on the SEIB, so a stronger ASR, VLM, or motion backend can be swapped without rewriting the outer loop.</p>
+
+<p style="text-align: center"><img src="./figures/unify-realizer.png"
+    style="max-width:85%"></p>
+<p style="text-align: center; margin-bottom: 50px;">
+    Speech-aligned motion realization in EIH. Sentence-level non-verbal descriptions and duration drive streaming text-to-motion and online retargeting; skills and co-speech motion are merged by per-domain arbitration before jerk-limited tracking.
+</p>
+
+<p>We implement EIH on an Astribot S1 humanoid. Each functional module runs as an independent plugin over gRPC. The measured interaction latency is about 0.984 s, depending on ASR (0.071 s), LLM (0.601 s), and the TTS API call (0.312 s). The current skill library includes volume control, <em>look-at</em>, and <em>point-at</em>; co-speech gestures are produced by the training-free motion realizer.</p>
+
+
+<h2>Experimental Results</h2>
+
+<p>A small live cohort (N=20) completes three short scripts on Astribot S1: interrupt recovery, visual events, and slow deliberation. We also compare the training-free motion realizer with recent co-speech models after retargeting every method to the same 21-DoF body.</p>
+
+<p style="text-align: center"><img src="./figures/real-demo.png"
+    style="max-width:100%"></p>
+<p style="text-align: center; margin-bottom: 50px;">
+    Overall real-time EIH interaction on Astribot S1 across storytelling, audio/visual barge-in, skill execution, visual event handling, and slow deliberation.
+</p>
+
+<p style="text-align: center"><img src="./figures/user_likeness.png"
+    style="max-width:55%"></p>
+<p style="text-align: center; margin-bottom: 50px;">
+    S1 ratings. Full EIH versus turn-based control on interruption timeliness and recovery naturalness (1–5; higher is better).
+</p>
+
+<p><b>Interrupt recovery.</b> Turn-based control forbids mid-utterance cancel, so halt and recovery delay are undefined.</p>
+<div class="results-wrap">
+<table class="table table-sm table-bordered">
+  <thead>
+    <tr><th>Metric</th><th>Full</th><th>Turn-based</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Halt success [%] ↑</td><td><b>96.0</b></td><td>N/A</td></tr>
+    <tr><td>Repair success [%] ↑</td><td><b>83.3</b></td><td>12.5</td></tr>
+    <tr><td>Recovery delay [ms] ↓</td><td><b>1750</b></td><td>N/A</td></tr>
+  </tbody>
+</table>
+</div>
+<p class="results-caption">S1 interrupt recovery from traces.</p>
+
+<p><b>Scripted ablations.</b> Visual-event off uses language-only perception in the visual-event script. Slow off uses the fast path only.</p>
+<div class="results-wrap">
+<table class="table table-sm table-bordered">
+  <thead>
+    <tr><th>Metric</th><th>Full</th><th>w/o visual-event</th><th>w/o slow</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>S2 referent / visual interrupt ↑</td><td><b>97.5</b></td><td>0.0</td><td>89.0</td></tr>
+    <tr><td>S3 skill or context applied ↑</td><td><b>100.0</b></td><td>95.0</td><td>67.5</td></tr>
+  </tbody>
+</table>
+</div>
+<p class="results-caption">Scripted ablations on the same cohort [%].</p>
+
+<p><b>Co-speech motion.</b> Comparison on 100 shared English utterances from BEAT2, after retargeting to Astribot S1. FGD and CR: lower is better; BC: closer to GT is better; DIV: higher is better. Best per column in <b>bold</b>. Second best in <u>underline</u>.</p>
+<div class="results-wrap">
+<table class="table table-sm table-bordered">
+  <thead>
+    <tr><th>Method</th><th>FGD ↓</th><th>BC →</th><th>DIV ↑</th><th>CR ↓</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>GT (reference)</td><td>0.00</td><td>0.154</td><td>0.799</td><td>0.05</td></tr>
+    <tr><td>DiffSHEG</td><td>96.07</td><td>0.135<sub>Δ0.019</sub></td><td>0.410</td><td>0.04</td></tr>
+    <tr><td>SemTalk</td><td>68.08</td><td>0.208<sub>Δ0.054</sub></td><td>1.563</td><td>0.06</td></tr>
+    <tr><td>SemGest</td><td>102.84</td><td><b>0.144</b><sub>Δ0.010</sub></td><td>1.383</td><td>0.09</td></tr>
+    <tr><td>MIBURI</td><td><b>48.77</b></td><td>0.212<sub>Δ0.058</sub></td><td>1.568</td><td>0.05</td></tr>
+    <tr><td>EIH w/o OTG &amp; w/o CF</td><td><u>74.33</u></td><td><u>0.138</u><sub>Δ0.016</sub></td><td><b>1.572</b></td><td>0.07</td></tr>
+    <tr><td>EIH w/o OTG</td><td>78.85</td><td>0.136<sub>Δ0.018</sub></td><td><u>1.470</u></td><td><b>0.00</b></td></tr>
+    <tr><td>EIH (ours)</td><td>81.36</td><td>0.131<sub>Δ0.023</sub></td><td>1.398</td><td><b>0.00</b></td></tr>
+  </tbody>
+</table>
+</div>
+<p class="results-caption">
+    Jerk-limited tracking and collision filtering trade distributional fidelity for feasible on-robot motion: collision rate falls to 0.00, while diversity remains above the retargeted ground-truth reference.
+</p>
+
+
+<h2>How to cite</h2>
+
+<p>
+<div class="card">
+<h3 class="card-header">Bibtex</h3>
+<div class="card-block">
+<pre class="card-text clickselect">
+
+@article{liu2026EIH,
+  title={Embodied Interaction Harness: A Real-Time Runtime for Multimodal Human-Robot Interaction},
+  author={Liu, Yunfei and Gui, Youqiang and Li, Yu},
+  journal={arXiv preprint arXiv:2612.34237},
+  year={2026}
+}
+</pre>
+</div>
+</div>
+</p>
+
+</div>
+</div>
+
+
+</div> <!-- container -->
+
+</body>
+</html>
