@@ -17,6 +17,6 @@ I got my Ph.D. degree from Beihang University, advised by Prof. [Feng Lu](http:/
 
 Previously, I also worked on Physical-based Low-level Vision (e.g., [USI3D](https://liuyunfei.net/projects/cvpr20/index.html), [SGRRN](https://dl.acm.org/doi/10.1145/3510821), [SILS](https://arxiv.org/abs/1906.00734)), Network Interpretability ([Refool](https://arxiv.org/abs/2007.02343)), AR/VR ([EGNIA](https://github.com/zhaoyuhsin/Edge-Guided-Near-Eye-Image-Analysis-for-Head-Mounted-Displays), [3DEG](https://ieeexplore.ieee.org/document/9756767)), and Industrial Anomaly Detection ([UTAD](https://arxiv.org/pdf/2103.11671.pdf)).
 
-I serve as an area chair for ACMMMM, ICPR and a reviewer for international conferences and journals, *e.g.*, CVPR, ICCV, NeuIPS, ICLR, ICML, ACM MM, TPAMI, IJCV, PR, TVCG, *etc.*.
+I serve as an area chair for ACMMM, ICPR and a reviewer for international conferences and journals, *e.g.*, CVPR, ICCV, NeuIPS, ICLR, ICML, ACM MM, TPAMI, IJCV, PR, TVCG, *etc.*.
 
 > 👏 We are currently looking for self-motivated interns to explore cutting-edge techniques such as Gaussian Splatting, DM/FM, Robot Use Agents, Real-to-Simluation-to-Real loop. Feel free to [contact me](mailto:liuyunfei@idea.edu.cn) if you are interested. [zhihu](https://zhuanlan.zhihu.com/p/1994722304043791044), [xiaohongshu](https://www.xiaohongshu.com/explore/6b289b93000000000d00753a?xsec_token=ABe-fJySwNjrKtf4j3GCEoqIfOxdZSIJuyFLpA-rMvXXY=&xsec_source=pc_user).
