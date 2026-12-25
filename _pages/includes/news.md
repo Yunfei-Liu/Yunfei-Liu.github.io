@@ -1,13 +1,13 @@
 # 🔥 News
 - *[December, 2026]*: &nbsp;📢 Call for paper! Our CVPR 2027 Workshop proposal (Physics-Inspired Visual AI - Grounding Foundation, Generative, and World Models in Physical Principles - In Conjunction with IJCV Special Issue) is accepted. Project page and Details are coming soon!
 - *[December, 2026]*: &nbsp;🎉 We release two robot-human interaction papers, [EIH](https://arxiv.org/abs/2612.34237) and [EIP](https://arxiv.org/abs/2611.27327).
-- *[December, 2026]*: &nbsp;🎉 I serve as a Area Chair for [ACMMM 2027](https://2027.acmmm.org/).
-- *[November, 2026]*: &nbsp;🎉 I serve as a Area Chair for [ICPR 2027](https://www.icpr2027.com/).
+- *[December, 2026]*: &nbsp;🎉 I serve as Area Chair for [ACMMM 2027](https://2027.acmmm.org/).
+- *[November, 2026]*: &nbsp;🎉 I serve as Area Chair for [ICPR 2027](https://www.icpr2027.com/).
 - *[November, 2026]*: &nbsp;🎉 A dexterous manipulation and tactile sensing project supported by the Natural Science Foundation of. Gansu Province, China!
 - *[November, 2026]*: &nbsp;📢 Call for paper! We host IJCV special issue named **Physics-Inspired Visual AI**! [Details](https://ijcv-pivai.github.io/)
 - *[November, 2026]*: &nbsp;🎉 One AAAI paper is accepted. Project and Code are coming soon!
 - *[March, 2026]*: &nbsp;🎉 One SIGGRAPH paper is accepted. [Project](https://wujh2001.github.io/PEAR/) and [codes](https://github.com/Pixel-Talk/PEAR/) are released, welcome to star us!
-- *[March, 2026]*: &nbsp;🎉 I serve as a Area Chair for [ICPR 2026](https://icpr2026.org/).
+- *[March, 2026]*: &nbsp;🎉 I serve as Area Chair for [ICPR 2026](https://icpr2026.org/).
 
 - *[2025]*: 5 papers have been accepted by TVCG, ICLR, CVPR, ICCV.
 
